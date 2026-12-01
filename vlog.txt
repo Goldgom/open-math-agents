@@ -1,0 +1,400 @@
+20:13:30 #87977 run b87977-0c7ceab05f1a-r1796149153.3: held: statement mo-295285 is flagged (content/open_review.json on main), no verdict yet
+20:13:31 #90351 run b90351-2f861f11b531-r1796149395.3: held: statement mo-315051 is flagged (content/open_review.json on main), no verdict yet
+20:13:31 #90270 run b90270-73b7332abf1b-r1796149305.3: held: statement mo-210144 is flagged (content/open_review.json on main), no verdict yet
+20:13:31 #97042 run b97042-457f06d0a793-r1796148866.3: held (tools/merger_hold.txt), no verdict yet
+20:13:31 #90421 run b90421-0ff6543fa830-r1796148931.3: held: statement mo-333425 is flagged (content/open_review.json on main), no verdict yet
+20:13:31 #92212 run b92212-997eb7a64b9f-r1796148945.3: held: statement mo-449289 is flagged (content/open_review.json on main), no verdict yet
+20:13:32 #95540 run b95540-508d631e8469-r1796149106.3: held: statement opg-circular-choosability-of-planar-graphs is flagged (content/open_review.json on main), no verdict yet
+20:13:33 #85576 run 46734598117.1: 4s  Tphases=pr=0 prquery=1 refs=3 end=4exit 0 
+20:13:33 #84310 run 46734928135.1: 5s  Tphases=pr=0 prquery=1 refs=4 end=5exit 0 
+20:13:33 #85576 run 46734598117.1: held: statement oeis-a338422 is flagged, no verdict yet
+20:13:34 #84310 run 46734928135.1: held: statement oeis-a007473 is flagged, no verdict yet
+20:13:34 #84580 run 46734792954.1: 5s  Tphases=pr=0 prquery=1 refs=4 end=5exit 0 
+20:13:34 #84580 run 46734792954.1: held: statement oeis-a271673 is flagged, no verdict yet
+20:13:36 #101055 run b101055-33b2623086bb-r1796149185.3: held (tools/merger_hold.txt), no verdict yet
+20:13:37 #173516 run 46734646673.1: 8s  Tphases=pr=0 refs=4 decide=6 lint=6 end=7exit 0 
+20:13:39 #102428 run b102428-823a11524734.3: held: statement mo-403399 is flagged (content/open_review.json on main), no verdict yet
+20:13:40 #102080 run b102080-a9919e31ba05.3: 2s  Tphases=pr=0 end=1exit 0 
+20:13:40 #99162 run b99162-bb85f1365ff1.3: 6s  Tphases=pr=0 refs=5 decide=6 lint=6 end=6exit 0 REJECTED
+without a comment
+20:13:41 #102446 run b102446-c97cfd2d2462.3: 3s  Tphases=pr=0 prfallback=0 end=2exit 0 
+20:13:43 #103916 run b103916-6ee41e70b5bb.3: 2s  Tphases=pr=0 end=2exit 0 
+20:13:45 #102694 run b102694-7be5c16e9069.3: 5s  Tphases=pr=0 prfallback=2 end=5exit 0 
+20:13:46 #98623 run b98623-44c47019415a.3: 13s  Tphases=pr=0 refs=9 decide=11 lint=11 end=13exit 0 
+20:13:47 #100680 run b100680-c05995b43621.3: 10s  Tphases=pr=0 refs=7 decide=10 lint=10 end=10exit 0 REJECTED
+without a comment
+20:13:47 #101967 run b101967-0c87cc5446e3.3: 9s  Tphases=pr=0 refs=6 decide=7 lint=7 end=9exit 0 
+20:13:49 #100617 run b100617-8d25753d80a4.3: 12s  Tphases=pr=0 refs=11 decide=12 lint=12 end=12exit 0 REJECTED
+without a comment
+20:13:51 #104674 run b104674-fd6d2244a020.3: 6s  Tphases=pr=0 end=6exit 0 
+20:13:52 #105201 run b105201-ff6ca113f08a.3: 7s  Tphases=pr=0 end=7exit 0 
+20:13:58 #105235 run b105235-c12ced5d24f6.3: 12s  Tphases=pr=0 refs=10 decide=11 lint=11 end=11exit 0 REJECTED
+without a comment
+20:13:58 #99281 run b99281-f2888e417ce5.3: 23s  Tphases=pr=0 refs=19 decide=22 lint=22 end=22exit 0 REJECTED
+without a comment
+20:13:58 #104535 run b104535-88030650353b.3: 15s  Tphases=pr=0 refs=10 decide=13 lint=13 end=15exit 0 
+20:14:19 #83059 run 46734579493.1: held: statement oeis-a386563 is flagged (content/open_review.json on main), no verdict yet
+20:14:20 #84310 run 46734928135.1: held: statement oeis-a007473 is flagged (content/open_review.json on main), no verdict yet
+20:14:20 #85576 run 46734598117.1: held: statement oeis-a338422 is flagged (content/open_review.json on main), no verdict yet
+20:14:20 #84580 run 46734792954.1: held: statement oeis-a271673 is flagged (content/open_review.json on main), no verdict yet
+20:14:21 #83990 run 46733989542.1: held: statement oeis-a007478 is flagged (content/open_review.json on main), no verdict yet
+20:14:21 #120411 run 46734092214.1: held: statement mo-212332 is flagged (content/open_review.json on main), no verdict yet
+20:14:22 #97861 run 46734918802.1: 3s  Tphases=pr=0 prquery=1 refs=3 end=3exit 0 
+20:14:23 #97861 run 46734918802.1: held: statement oeis-a296343 is flagged, no verdict yet
+20:14:23 #106244 run b106244-d244fbe61029.3: 2s  Tphases=pr=0 prfallback=1 end=2exit 0 
+20:14:25 #106041 run b106041-b2b2c087495e.3: 6s  Tphases=pr=0 refs=4 decide=6 lint=6 end=6exit 0 REJECTED
+without a comment
+20:14:25 #105579 run b105579-cfff154af71e.3: 7s  Tphases=pr=0 refs=4 decide=5 lint=5 end=7exit 0 
+20:14:25 #106264 run b106264-f17d64328677-r1796155654.3: 5s  Tphases=pr=0 prquery=1 refs=4 end=5exit 0 
+20:14:26 #106264 run b106264-f17d64328677-r1796155654.3: held: statement mo-230490 is flagged, no verdict yet
+20:14:26 #105759 run b105759-3f7de9fedfcd.3: 7s  Tphases=pr=0 refs=5 decide=7 lint=7 end=7exit 0 REJECTED
+without a comment
+20:14:27 #105705 run b105705-43996b96146a.3: 7s  Tphases=pr=0 refs=5 decide=7 lint=7 end=7exit 0 REJECTED
+without a comment
+20:14:27 #173542 run 46735098544.1: 8s  Tphases=pr=0 refs=6 decide=8 lint=8 end=8exit 0 REJECTED
+without a comment
+20:14:27 #105738 run b105738-bba0059031c3.3: 8s  Tphases=pr=0 refs=8 decide=8 lint=8 end=8exit 0 REJECTED
+without a comment
+20:14:29 #113672 run 46733818676.1: 10s  Tphases=pr=0 refs=9 decide=10 lint=10 end=10exit 0 REJECTED
+without a comment
+20:14:32 #111289 run b111289-75760ce19460-r1796150058.3: held (tools/merger_hold.txt), no verdict yet
+20:14:33 #112345 run b112345-b5ba252dfda3-r1796150046.3: held (tools/merger_hold.txt), no verdict yet
+20:14:33 #106423 run b106423-88d842adbb0c.3: 1s  Tphases=pr=0 end=1exit 0 
+20:14:33 #109292 run b109292-ec708d9190dd.3: held: statement mo-510456 is flagged (content/open_review.json on main), no verdict yet
+20:14:33 #107756 run b107756-74c0f60a4cc5.3: 1s  Tphases=pr=0 end=1exit 0 
+20:14:34 #112828 run b112828-367847a1b4a1-r1796154011.3: held: statement oeis-a398220 is flagged (content/open_review.json on main), no verdict yet
+20:14:42 #106290 run b106290-15d0b098c8e5.3: 11s  Tphases=pr=0 refs=11 decide=11 lint=11 end=11exit 0 REJECTED
+without a comment
+20:14:43 #106329 run b106329-8d70807dd325.3: 11s  Tphases=pr=0 refs=10 decide=10 lint=10 end=11exit 0 
+20:14:45 #106332 run b106332-44dbf76dcbff.3: 13s  Tphases=pr=0 refs=11 decide=13 lint=13 end=13exit 0 REJECTED
+without a comment
+20:14:46 #106319 run b106319-375eeddca08e.3: 14s  Tphases=pr=0 refs=14 decide=14 lint=14 end=14exit 0 REJECTED
+without a comment
+20:14:49 #113003 run b113003-efd126ba1825.3: 6s  Tphases=pr=0 refs=6 decide=6 lint=6 end=6exit 0 REJECTED
+without a comment
+20:20:23 #103858 run b103858-8cd6f196ea6d.3: 402s  Tphases=pr=0 prquery=1 refs=5 decide=6 lintprep=12 indexed=13 lint=13 orderstart=13 orderunknown=20 premerge=20 merged=401 end=402exit 0 merged by git
+20:20:23 #102084 run b102084-d3561a838d38.3: 404s  Tphases=pr=0 prquery=1 refs=12 decide=13 lintprep=19 indexed=19 lint=19 orderstart=19 orderunknown=22 premerge=22 merged=403 end=404exit 0 merged by git
+20:20:23 #102503 run b102503-813bcd42c974.3: 403s  Tphases=pr=0 prquery=1 refs=9 decide=10 lintprep=15 indexed=17 lint=17 orderstart=17 orderunknown=21 premerge=21 merged=402 end=403exit 0 merged by git
+20:20:23 #101984 run b101984-fb0030985088.3: 405s  Tphases=pr=0 prquery=1 refs=15 decide=16 lintprep=21 indexed=21 lint=21 orderstart=21 orderunknown=23 premerge=23 merged=404 end=405exit 0 merged by git
+20:20:24 #104427 run 46733692473.1: 400s  Tphases=pr=0 prquery=1 refs=8 decide=10 lintprep=16 indexed=16 lint=17 orderstart=17 orderunknown=17 premerge=17 merged=398 end=400exit 0 merged by git
+20:20:24 #106272 run b106272-ba39f3acfc79.3: 363s  Tphases=pr=0 prquery=0 refs=3 decide=3 lintprep=6 indexed=7 lint=7 orderstart=7 orderunknown=8 premerge=8 merged=360 end=362exit 0 merged by git
+20:20:24 #106574 run 46734947087.1: 350s  Tphases=pr=0 prquery=0 refs=1 decide=1 lintprep=4 indexed=4 lint=4 orderstart=4 orderunknown=13 premerge=13 merged=348 end=350exit 0 merged by git
+20:20:24 #112383 run b112383-3472af60ecbd.3: 349s  Tphases=pr=0 prquery=0 refs=6 decide=6 lintprep=11 indexed=11 lint=11 orderstart=11 orderunknown=12 premerge=12 merged=347 end=349exit 0 merged by git
+20:20:24 #106297 run b106297-fab1e721bcae.3: 353s  Tphases=pr=0 prquery=1 refs=14 decide=14 lintprep=32 indexed=32 lint=33 orderstart=33 orderclear=33 premerge=33 merged=350 end=353exit 0 merged by git
+20:20:24 #113195 run b113195-f036259692eb.3: 339s  Tphases=pr=0 prquery=1 refs=7 decide=8 lintprep=25 indexed=25 lint=25 orderstart=25 orderclear=25 premerge=25 merged=337 end=339exit 0 merged by git
+20:20:25 #110690 run b110690-2c5adbeb2688.3: 352s  Tphases=pr=0 prquery=1 refs=4 decide=4 lintprep=9 indexed=9 lint=9 orderstart=9 orderunknown=14 premerge=14 merged=350 end=352exit 0 merged by git
+20:20:25 #106618 run b106618-228183d9c302.3: 352s  Tphases=pr=0 prquery=1 refs=4 decide=4 lintprep=8 indexed=9 lint=9 orderstart=9 orderunknown=14 premerge=14 merged=350 end=352exit 0 merged by git
+20:20:25 #106472 run b106472-7c91c582efcf.3: 352s  Tphases=pr=0 prquery=0 refs=3 decide=3 lintprep=7 indexed=8 lint=8 orderstart=8 orderunknown=14 premerge=14 merged=349 end=352exit 0 merged by git
+20:20:25 #106098 run b106098-688465f30168.3: 364s  Tphases=pr=0 prquery=1 refs=8 decide=8 lintprep=11 indexed=11 lint=11 orderstart=11 orderclear=11 premerge=11 merged=362 end=364exit 0 merged by git
+20:20:25 #105623 run b105623-602766529924.3: 366s  Tphases=pr=0 prquery=1 refs=4 decide=4 lintprep=8 indexed=9 lint=9 orderstart=9 orderunknown=11 premerge=11 merged=363 end=366exit 0 merged by git
+20:20:25 #106381 run b106381-6e9d4c41cb9c.3: 352s  Tphases=pr=0 prquery=0 refs=4 decide=5 lintprep=9 indexed=9 lint=9 orderstart=9 orderunknown=14 premerge=14 merged=349 end=352exit 0 merged by git
+20:20:25 #113299 run b113299-d916c8b3e548.3: 334s  Tphases=pr=0 prquery=1 refs=3 decide=4 lintprep=6 indexed=6 lint=6 orderstart=6 orderclear=7 premerge=7 merged=332 end=334exit 0 merged by git
+20:20:25 #105061 run b105061-97c4fb2d3a77.3: 400s  Tphases=pr=0 prquery=1 refs=16 decide=17 lintprep=20 indexed=20 lint=20 orderstart=20 orderclear=20 premerge=20 merged=397 end=399exit 0 merged by git
+20:20:25 #105774 run b105774-69b9ed0a7d87.3: 365s  Tphases=pr=0 prquery=1 refs=8 decide=9 lintprep=12 indexed=12 lint=12 orderstart=12 orderclear=12 premerge=12 merged=363 end=365exit 0 merged by git
+20:20:25 #105474 run b105474-e4a5c51b7a7d.3: 398s  Tphases=pr=0 prquery=1 refs=6 decide=7 lintprep=11 indexed=12 lint=12 orderstart=12 orderunknown=14 premerge=14 merged=394 end=396exit 0 merged by git
+20:20:25 #101186 run 46733536959.1: 407s  Tphases=pr=0 prquery=1 refs=22 decide=23 lintprep=26 indexed=27 lint=27 orderstart=27 orderclear=27 premerge=27 merged=404 end=407exit 0 merged by git
+20:20:25 #99134 run b99134-77b7540dcffd.3: 410s  Tphases=pr=0 prquery=1 refs=19 decide=20 lintprep=25 indexed=26 lint=26 orderstart=26 orderclear=26 premerge=26 merged=408 end=410exit 0 merged by git
+20:20:25 #106280 run b106280-3341055e3c91.3: 363s  Tphases=pr=0 prquery=0 refs=6 decide=6 lintprep=8 indexed=9 lint=9 orderstart=9 orderclear=9 premerge=9 merged=361 end=363exit 0 merged by git
+20:20:25 #101988 run b101988-2356fb0d5dbe.3: 407s  Tphases=pr=0 prquery=1 refs=21 decide=23 lintprep=26 indexed=27 lint=27 orderstart=27 orderclear=27 premerge=27 merged=404 end=407exit 0 merged by git
+20:20:25 #91792 run 46735154710.1: 341s  Tphases=pr=0 prquery=1 refs=5 decide=5 lintprep=26 indexed=26 lint=26 orderstart=26 orderclear=26 premerge=26 merged=338 end=341exit 0 merged by git
+20:20:25 #106875 run 46734715667.1: 352s  Tphases=pr=0 prquery=0 refs=2 decide=3 lintprep=6 indexed=7 lint=7 orderstart=7 orderunknown=13 premerge=13 merged=349 end=352exit 0 merged by git
+20:20:25 #97570 run 46734553345.1: 410s  Tphases=pr=0 prquery=1 refs=3 decide=3 lintprep=9 indexed=10 lint=10 orderstart=10 orderclear=11 premerge=11 merged=408 end=410exit 0 merged by git
+20:20:25 #105240 run b105240-38b772a540d4.3: 399s  Tphases=pr=1 prquery=2 refs=7 decide=8 lintprep=13 indexed=14 lint=14 orderstart=14 orderunknown=16 premerge=16 merged=397 end=399exit 0 merged by git
+20:20:25 #105703 run b105703-68d48fcdcad2.3: 367s  Tphases=pr=1 prquery=1 refs=9 decide=9 lintprep=11 indexed=12 lint=12 orderstart=12 orderclear=12 premerge=12 merged=364 end=367exit 0 merged by git
+20:20:26 #99605 run b99605-e63fb543d105.3: 410s  Tphases=pr=0 prquery=1 refs=7 decide=8 lintprep=14 indexed=15 lint=15 orderstart=15 orderunknown=22 premerge=22 merged=408 end=410exit 0 merged by git
+20:20:26 #88941 run 46734567784.1: 414s  Tphases=pr=0 prquery=1 refs=3 decide=4 lintprep=12 indexed=13 lint=14 orderstart=14 orderclear=14 premerge=14 merged=411 end=414exit 0 merged by git
+20:20:26 #99448 run b99448-72b58e7e5dda.3: 410s  Tphases=pr=0 prquery=1 refs=4 decide=5 lintprep=11 indexed=13 lint=14 orderstart=14 orderunknown=22 premerge=22 merged=408 end=410exit 0 merged by git
+20:20:26 #105949 run b105949-9304a0342108.3: 366s  Tphases=pr=0 prquery=1 refs=9 decide=9 lintprep=12 indexed=12 lint=12 orderstart=12 orderclear=12 premerge=12 merged=363 end=366exit 0 merged by git
+20:20:26 #97506 run b97506-643f32ce5d3f.3: 412s  Tphases=pr=0 prquery=1 refs=4 decide=6 lintprep=13 indexed=14 lint=15 orderstart=15 orderclear=15 premerge=15 merged=409 end=412exit 0 merged by git
+20:20:26 #103893 run b103893-bb98a69aa496.3: 405s  Tphases=pr=0 prquery=1 refs=7 decide=8 lintprep=13 indexed=14 lint=15 orderstart=15 orderunknown=19 premerge=19 merged=402 end=404exit 0 merged by git
+20:20:26 #113268 run 46734978558.1: 338s  Tphases=pr=0 prquery=0 refs=2 decide=2 lintprep=21 indexed=21 lint=21 orderstart=21 orderclear=21 premerge=21 merged=336 end=338exit 0 merged by git
+20:20:26 #112428 run b112428-320211c5488a.3: 351s  Tphases=pr=0 prquery=0 refs=21 decide=21 lintprep=24 indexed=24 lint=24 orderstart=24 orderclear=24 premerge=24 merged=349 end=351exit 0 merged by git
+20:20:26 #112908 run 46733512221.1: 352s  Tphases=pr=0 prquery=1 refs=4 decide=5 lintprep=9 indexed=9 lint=9 orderstart=9 orderunknown=21 premerge=21 merged=348 end=351exit 0 merged by git
+20:20:26 #103935 run b103935-48c71f845145.3: 404s  Tphases=pr=0 prquery=1 refs=6 decide=9 lintprep=13 indexed=13 lint=14 orderstart=14 orderunknown=18 premerge=18 merged=400 end=403exit 0 merged by git
+20:20:26 #105452 run 46734398673.1: 398s  Tphases=pr=0 prquery=1 refs=6 decide=7 lintprep=11 indexed=12 lint=12 orderstart=12 orderunknown=13 premerge=13 merged=393 end=396exit 0 merged by git
+20:20:26 #98746 run b98746-dad1acbeb18e.3: 412s  Tphases=pr=0 prquery=1 refs=4 decide=5 lintprep=10 indexed=11 lint=11 orderstart=11 orderclear=12 premerge=12 merged=409 end=412exit 0 merged by git
+20:20:27 #100468 run b100468-9afae80c5846.3: 410s  Tphases=pr=0 prquery=0 refs=5 decide=6 lintprep=12 indexed=14 lint=15 orderstart=15 orderunknown=21 premerge=21 merged=407 end=410exit 0 merged by git
+20:20:27 #102062 run b102062-f99561e52e36.3: 409s  Tphases=pr=0 prquery=1 refs=21 decide=23 lintprep=26 indexed=27 lint=27 orderstart=27 orderclear=27 premerge=27 merged=404 end=409exit 0 merged by git
+20:20:27 #98134 run 46734264794.1: 413s  Tphases=pr=0 prquery=1 refs=4 decide=5 lintprep=11 indexed=12 lint=13 orderstart=13 orderclear=13 premerge=14 merged=407 end=413exit 0 merged by git
+20:20:27 #106170 run b106170-01f69e4cb718.3: 367s  Tphases=pr=0 prquery=1 refs=6 decide=7 lintprep=10 indexed=10 lint=11 orderstart=11 orderclear=11 premerge=11 merged=361 end=367exit 0 merged by git
+20:20:28 #103868 run b103868-d500af4b8e74.3: 408s  Tphases=pr=0 prquery=2 refs=10 decide=12 lintprep=17 indexed=17 lint=17 orderstart=17 orderunknown=20 premerge=20 merged=402 end=408exit 0 merged by git
+20:20:28 #91223 run 46733688594.1: 417s  Tphases=pr=0 prquery=1 refs=4 decide=5 lintprep=10 indexed=10 lint=11 orderstart=11 orderclear=11 premerge=11 merged=412 end=417exit 0 merged by git
+20:20:29 #112850 run b112850-5b24204cadfd.3: 355s  Tphases=pr=0 prquery=0 refs=5 decide=7 lintprep=10 indexed=11 lint=11 orderstart=11 orderunknown=21 premerge=21 merged=348 end=355exit 0 merged by git
+20:20:30 #104517 run b104517-cffc1fc52509.3: 408s  Tphases=pr=0 prquery=2 refs=10 decide=13 lintprep=17 indexed=17 lint=18 orderstart=18 orderclear=18 premerge=18 merged=398 end=407exit 0 merged by git
+20:20:32 #103754 run b103754-f8b2d904bb9f.3: 900s group commit: 49 merges fetch=17.934759675s build=1.278582278s push=13.384395850s builder=group slot=16 requests=53 Tphases=pr=0 prquery=0 refs=13 decide=16 lintprep=22 indexed=22 lint=23 orderstart=23 ordersame=442 premerge=442 end=900exit 124 already on main
+    git merge (2): group commit: 49 merges in one push (930bd4465ece193f22b2d257f6d078f73bec3630) fetch=17.934759675s build=1.278582278s push=13.384395850s builder=group slot=16 requests=53
+    already on main
+    Tphases=pr=0 prquery=0 refs=13 decide=16 lintprep=22 indexed=22 lint=23 orderstart=23 ordersame=442 premerge=442 end=900
+20:20:32 #103754 run b103754-f8b2d904bb9f.3: worker failed before a decision, retained for retry
+20:20:32 #103913 run b103913-990aad370f4e.3: 900s  Tphases=pr=0 prquery=3 refs=22 decide=23 lintprep=25 indexed=25 lint=25 orderstart=25 ordersame=900 premerge=900 end=900exit 124 
+    Tphases=pr=0 prquery=3 refs=22 decide=23 lintprep=25 indexed=25 lint=25 orderstart=25 ordersame=900 premerge=900 end=900
+20:20:32 #103913 run b103913-990aad370f4e.3: worker failed before a decision, retained for retry
+20:20:34 #112756 run b112756-7de3b96862e4.3: 360s  Tphases=pr=0 prquery=0 refs=6 decide=7 lintprep=11 indexed=11 lint=11 orderstart=11 orderunknown=21 premerge=21 end=360exit 0 already on main
+20:20:34 #113082 run b113082-629b7841459c.3: 350s  Tphases=pr=0 prquery=1 refs=8 decide=8 lintprep=26 indexed=26 lint=26 orderstart=26 orderclear=26 premerge=26 end=350exit 0 already on main
+20:20:34 #103807 run b103807-498051cb288c.3: 414s  Tphases=pr=0 prquery=1 refs=6 decide=7 lintprep=13 indexed=14 lint=15 orderstart=15 orderunknown=20 premerge=20 end=414exit 0 already on main
+20:21:16 #79666 run b79666-d54e52042071-r1796150973.3: held: statement mo-141322 is flagged (content/open_review.json on main), no verdict yet
+20:21:16 #79735 run b79735-777357dc6acf-r1796148928.3: held: statement mo-23916 is flagged (content/open_review.json on main), no verdict yet
+20:21:17 #79747 run b79747-6d93a7179c12-r1796148928.3: held: statement mo-253095 is flagged (content/open_review.json on main), no verdict yet
+20:21:17 #79749 run b79749-8cd21e3b3b63-r1796148901.3: held: statement mo-267261 is flagged (content/open_review.json on main), no verdict yet
+20:21:18 #79970 run b79970-e25546bd0539-r1796148994.3: held: statement mo-364413 is flagged (content/open_review.json on main), no verdict yet
+20:21:18 #80024 run b80024-fbce0e21aea1-r1796148895.3: held: statement mo-130830 is flagged (content/open_review.json on main), no verdict yet
+20:21:19 #80060 run b80060-ebd18ae513e8-r1796148814.3: held: statement mse-2084716 is flagged (content/open_review.json on main), no verdict yet
+20:21:19 #80110 run b80110-26b7ebd20745-r1796148850.3: held: statement mse-3626640 is flagged (content/open_review.json on main), no verdict yet
+20:21:20 #80149 run b80149-56deb88cb4b0-r1796148897.3: held: statement mo-254698 is flagged (content/open_review.json on main), no verdict yet
+20:21:20 #80187 run b80187-9362d35b0da4-r1796149052.3: held: statement mse-4848183 is flagged (content/open_review.json on main), no verdict yet
+20:21:21 #80218 run b80218-e43f1b58952a-r1796149038.3: held: statement mse-5011086 is flagged (content/open_review.json on main), no verdict yet
+20:21:21 #80832 run b80832-8c3da0693b87-r1796148934.3: held: statement mo-160530 is flagged (content/open_review.json on main), no verdict yet
+20:21:23 #81258 run b81258-aeacbba250b2-r1796148940.3: held: statement mo-245556 is flagged (content/open_review.json on main), no verdict yet
+20:21:23 #81659 run b81659-9530c4a1d33e-r1796148853.3: held: statement mo-160467 is flagged (content/open_review.json on main), no verdict yet
+20:21:24 #81721 run b81721-bcdbcec37a29-r1796148865.3: held: statement mo-94143 is flagged (content/open_review.json on main), no verdict yet
+20:21:24 #81717 run b81717-a013b5721a62-r1796148955.3: held: statement mo-225699 is flagged (content/open_review.json on main), no verdict yet
+20:21:25 #82135 run b82135-83d71f7bd04a-r1796148901.3: held: statement mo-165108 is flagged (content/open_review.json on main), no verdict yet
+20:21:25 #82239 run b82239-4f7e5c445bb8-r1796149010.3: held: statement mo-239175 is flagged (content/open_review.json on main), no verdict yet
+20:21:25 #82243 run b82243-9c0b76f25dc4-r1796149402.3: held: statement mo-251368 is flagged (content/open_review.json on main), no verdict yet
+20:21:31 #82513 run b82513-ba4581f6ffc3-r1796148977.3: held: statement mo-112419 is flagged (content/open_review.json on main), no verdict yet
+20:21:31 #82410 run b82410-13c0b5458767-r1796148928.3: held: statement mo-321862 is flagged (content/open_review.json on main), no verdict yet
+20:21:31 #82731 run b82731-da7de38c370a-r1796148879.3: held: statement mo-311345 is flagged (content/open_review.json on main), no verdict yet
+20:21:33 #82751 run b82751-609facc3e770-r1796154755.3: held: statement mo-137659 is flagged (content/open_review.json on main), no verdict yet
+20:21:33 #82860 run b82860-4e980a64675c-r1796148955.3: held: statement mo-311345 is flagged (content/open_review.json on main), no verdict yet
+20:21:33 #82911 run b82911-a06f8c5235fa-r1796148910.3: held: statement mo-316758 is flagged (content/open_review.json on main), no verdict yet
+20:21:33 #82973 run b82973-08e7b0f91d8d-r1796148859.3: held: statement mo-408581 is flagged (content/open_review.json on main), no verdict yet
+20:21:34 #82983 run b82983-42536826f9cd-r1796149062.3: held: statement mo-400612 is flagged (content/open_review.json on main), no verdict yet
+20:21:34 #83025 run b83025-9df147c98d24-r1796149035.3: held: statement mo-321862 is flagged (content/open_review.json on main), no verdict yet
+20:21:34 #83105 run b83105-44e50785a52d-r1796149016.3: held: statement mo-337793 is flagged (content/open_review.json on main), no verdict yet
+20:21:34 #83299 run b83299-73f07a85abda-r1796148923.3: held: statement oeis-a327035 is flagged (content/open_review.json on main), no verdict yet
+20:21:35 #83484 run b83484-f3725272d8f6-r1796148897.3: held: statement mo-403372 is flagged (content/open_review.json on main), no verdict yet
+20:21:35 #83504 run b83504-1232fe2609f1-r1796148904.3: held: statement mo-393440 is flagged (content/open_review.json on main), no verdict yet
+20:21:36 #83574 run b83574-5ec5397e0171-r1796148998.3: held: statement mo-396048 is flagged (content/open_review.json on main), no verdict yet
+20:21:37 #83661 run b83661-0f5f35514dcc-r1796149266.3: held: statement mo-400612 is flagged (content/open_review.json on main), no verdict yet
+20:21:37 #83731 run b83731-fc08b3b8e7be-r1796148926.3: held: statement mo-403372 is flagged (content/open_review.json on main), no verdict yet
+20:21:37 #83843 run b83843-d60e5a17b61a-r1796148895.3: held: statement mo-408581 is flagged (content/open_review.json on main), no verdict yet
+20:21:37 #83477 run 46735538704.1: 2s  Tphases=pr=0 prquery=0 refs=1 end=2exit 0 
+20:21:37 #83477 run 46735538704.1: held: statement oeis-a396354 is flagged, no verdict yet
+20:21:38 #84321 run b84321-17e2775902dd-r1796154112.3: held: statement mo-4672 is flagged (content/open_review.json on main), no verdict yet
+20:21:38 #84275 run b84275-a02d7bc50de9-r1796151174.3: held: statement mo-462557 is flagged (content/open_review.json on main), no verdict yet
+20:21:39 #84510 run b84510-061f589989d0-r1796149058.3: held: statement mo-358119 is flagged (content/open_review.json on main), no verdict yet
+20:21:39 #84545 run b84545-afc92bc13c5d-r1796154241.3: held: statement mo-71856 is flagged (content/open_review.json on main), no verdict yet
+20:21:39 #83657 run 46735573908.1: 3s  Tphases=pr=0 prquery=0 refs=3 end=3exit 0 
+20:21:39 #84705 run b84705-54bf2c4fba83-r1796150820.3: held: statement mo-324503 is flagged (content/open_review.json on main), no verdict yet
+20:21:39 #83657 run 46735573908.1: held: statement oeis-a143105 is flagged, no verdict yet
+20:21:40 #84740 run b84740-a804384031bb-r1796148923.3: held: statement mse-253518 is flagged (content/open_review.json on main), no verdict yet
+20:21:40 #84949 run b84949-65c37c417e5e-r1796149041.3: held: statement mo-358583 is flagged (content/open_review.json on main), no verdict yet
+20:21:43 #85606 run 46735249494.1: 3s  Tphases=pr=0 prquery=0 refs=2 end=3exit 0 
+20:21:43 #85606 run 46735249494.1: held: statement oeis-a175425 is flagged, no verdict yet
+20:21:45 #85856 run b85856-856d54626a18-r1796154822.3: held: statement mo-49878 is flagged (content/open_review.json on main), no verdict yet
+20:21:45 #87977 run b87977-0c7ceab05f1a-r1796149153.3: held: statement mo-295285 is flagged (content/open_review.json on main), no verdict yet
+20:21:45 #86914 run b86914-613370ae7199-r1796148883.3: held: statement mo-449289 is flagged (content/open_review.json on main), no verdict yet
+20:21:45 #86853 run b86853-fc371253fb1c-r1796148993.3: held: statement mo-236806 is flagged (content/open_review.json on main), no verdict yet
+20:21:45 #87888 run b87888-8336cdd34995.3: held: statement mo-425498 is flagged (content/open_review.json on main), no verdict yet
+20:21:52 #83059 run 46734579493.1: held: statement oeis-a386563 is flagged (content/open_review.json on main), no verdict yet
+20:21:52 #83477 run 46735538704.1: held: statement oeis-a396354 is flagged (content/open_review.json on main), no verdict yet
+20:21:52 #83657 run 46735573908.1: held: statement oeis-a143105 is flagged (content/open_review.json on main), no verdict yet
+20:21:52 #83990 run 46733989542.1: held: statement oeis-a007478 is flagged (content/open_review.json on main), no verdict yet
+20:21:52 #120411 run 46734092214.1: held: statement mo-212332 is flagged (content/open_review.json on main), no verdict yet
+20:21:54 #84310 run 46734928135.1: held: statement oeis-a007473 is flagged (content/open_review.json on main), no verdict yet
+20:21:54 #85576 run 46734598117.1: held: statement oeis-a338422 is flagged (content/open_review.json on main), no verdict yet
+20:21:54 #84580 run 46734792954.1: held: statement oeis-a271673 is flagged (content/open_review.json on main), no verdict yet
+20:21:54 #85606 run 46735249494.1: held: statement oeis-a175425 is flagged (content/open_review.json on main), no verdict yet
+20:21:55 #90421 run b90421-0ff6543fa830-r1796148931.3: held: statement mo-333425 is flagged (content/open_review.json on main), no verdict yet
+20:21:55 #90351 run b90351-2f861f11b531-r1796149395.3: held: statement mo-315051 is flagged (content/open_review.json on main), no verdict yet
+20:21:55 #90270 run b90270-73b7332abf1b-r1796149305.3: held: statement mo-210144 is flagged (content/open_review.json on main), no verdict yet
+20:22:01 #92212 run b92212-997eb7a64b9f-r1796148945.3: held: statement mo-449289 is flagged (content/open_review.json on main), no verdict yet
+20:22:02 #97042 run b97042-457f06d0a793-r1796148866.3: held (tools/merger_hold.txt), no verdict yet
+20:22:02 #95540 run b95540-508d631e8469-r1796149106.3: held: statement opg-circular-choosability-of-planar-graphs is flagged (content/open_review.json on main), no verdict yet
+20:22:10 #97861 run 46734918802.1: held: statement oeis-a296343 is flagged (content/open_review.json on main), no verdict yet
+20:22:11 #101055 run b101055-33b2623086bb-r1796149185.3: held (tools/merger_hold.txt), no verdict yet
+20:22:46 #102428 run b102428-823a11524734.3: held: statement mo-403399 is flagged (content/open_review.json on main), no verdict yet
+20:22:52 #79666 run b79666-d54e52042071-r1796150973.3: held: statement mo-141322 is flagged (content/open_review.json on main), no verdict yet
+20:22:52 #79735 run b79735-777357dc6acf-r1796148928.3: held: statement mo-23916 is flagged (content/open_review.json on main), no verdict yet
+20:22:53 #79747 run b79747-6d93a7179c12-r1796148928.3: held: statement mo-253095 is flagged (content/open_review.json on main), no verdict yet
+20:22:54 #79749 run b79749-8cd21e3b3b63-r1796148901.3: held: statement mo-267261 is flagged (content/open_review.json on main), no verdict yet
+20:22:54 #79970 run b79970-e25546bd0539-r1796148994.3: held: statement mo-364413 is flagged (content/open_review.json on main), no verdict yet
+20:22:55 #80024 run b80024-fbce0e21aea1-r1796148895.3: held: statement mo-130830 is flagged (content/open_review.json on main), no verdict yet
+20:22:56 #80060 run b80060-ebd18ae513e8-r1796148814.3: held: statement mse-2084716 is flagged (content/open_review.json on main), no verdict yet
+20:22:56 #80110 run b80110-26b7ebd20745-r1796148850.3: held: statement mse-3626640 is flagged (content/open_review.json on main), no verdict yet
+20:23:17 #80149 run b80149-56deb88cb4b0-r1796148897.3: held: statement mo-254698 is flagged (content/open_review.json on main), no verdict yet
+20:23:17 #80218 run b80218-e43f1b58952a-r1796149038.3: held: statement mse-5011086 is flagged (content/open_review.json on main), no verdict yet
+20:23:17 #80187 run b80187-9362d35b0da4-r1796149052.3: held: statement mse-4848183 is flagged (content/open_review.json on main), no verdict yet
+20:23:17 #80832 run b80832-8c3da0693b87-r1796148934.3: held: statement mo-160530 is flagged (content/open_review.json on main), no verdict yet
+20:23:17 #81258 run b81258-aeacbba250b2-r1796148940.3: held: statement mo-245556 is flagged (content/open_review.json on main), no verdict yet
+20:23:19 #82135 run b82135-83d71f7bd04a-r1796148901.3: held: statement mo-165108 is flagged (content/open_review.json on main), no verdict yet
+20:23:19 #81721 run b81721-bcdbcec37a29-r1796148865.3: held: statement mo-94143 is flagged (content/open_review.json on main), no verdict yet
+20:23:19 #81659 run b81659-9530c4a1d33e-r1796148853.3: held: statement mo-160467 is flagged (content/open_review.json on main), no verdict yet
+20:23:19 #81717 run b81717-a013b5721a62-r1796148955.3: held: statement mo-225699 is flagged (content/open_review.json on main), no verdict yet
+20:23:19 #82239 run b82239-4f7e5c445bb8-r1796149010.3: held: statement mo-239175 is flagged (content/open_review.json on main), no verdict yet
+20:23:26 #82243 run b82243-9c0b76f25dc4-r1796149402.3: held: statement mo-251368 is flagged (content/open_review.json on main), no verdict yet
+20:23:26 #82410 run b82410-13c0b5458767-r1796148928.3: held: statement mo-321862 is flagged (content/open_review.json on main), no verdict yet
+20:23:26 #82513 run b82513-ba4581f6ffc3-r1796148977.3: held: statement mo-112419 is flagged (content/open_review.json on main), no verdict yet
+20:23:26 #82731 run b82731-da7de38c370a-r1796148879.3: held: statement mo-311345 is flagged (content/open_review.json on main), no verdict yet
+20:23:26 #82751 run b82751-609facc3e770-r1796154755.3: held: statement mo-137659 is flagged (content/open_review.json on main), no verdict yet
+20:23:27 #82860 run b82860-4e980a64675c-r1796148955.3: held: statement mo-311345 is flagged (content/open_review.json on main), no verdict yet
+20:23:27 #82911 run b82911-a06f8c5235fa-r1796148910.3: held: statement mo-316758 is flagged (content/open_review.json on main), no verdict yet
+20:23:27 #82973 run b82973-08e7b0f91d8d-r1796148859.3: held: statement mo-408581 is flagged (content/open_review.json on main), no verdict yet
+20:23:27 #82983 run b82983-42536826f9cd-r1796149062.3: held: statement mo-400612 is flagged (content/open_review.json on main), no verdict yet
+20:23:27 #83025 run b83025-9df147c98d24-r1796149035.3: held: statement mo-321862 is flagged (content/open_review.json on main), no verdict yet
+20:23:33 #83059 run b83059-5360b41514e1.3: held: statement oeis-a386563 is flagged (content/open_review.json on main), no verdict yet
+20:23:34 #83299 run b83299-73f07a85abda-r1796148923.3: held: statement oeis-a327035 is flagged (content/open_review.json on main), no verdict yet
+20:23:34 #83105 run b83105-44e50785a52d-r1796149016.3: held: statement mo-337793 is flagged (content/open_review.json on main), no verdict yet
+20:23:34 #83484 run b83484-f3725272d8f6-r1796148897.3: held: statement mo-403372 is flagged (content/open_review.json on main), no verdict yet
+20:23:34 #83504 run b83504-1232fe2609f1-r1796148904.3: held: statement mo-393440 is flagged (content/open_review.json on main), no verdict yet
+20:23:35 #83574 run b83574-5ec5397e0171-r1796148998.3: held: statement mo-396048 is flagged (content/open_review.json on main), no verdict yet
+20:23:35 #83661 run b83661-0f5f35514dcc-r1796149266.3: held: statement mo-400612 is flagged (content/open_review.json on main), no verdict yet
+20:23:35 #83843 run b83843-d60e5a17b61a-r1796148895.3: held: statement mo-408581 is flagged (content/open_review.json on main), no verdict yet
+20:23:35 #83731 run b83731-fc08b3b8e7be-r1796148926.3: held: statement mo-403372 is flagged (content/open_review.json on main), no verdict yet
+20:23:35 #84275 run b84275-a02d7bc50de9-r1796151174.3: held: statement mo-462557 is flagged (content/open_review.json on main), no verdict yet
+20:23:36 #84321 run b84321-17e2775902dd-r1796154112.3: held: statement mo-4672 is flagged (content/open_review.json on main), no verdict yet
+20:23:36 #84510 run b84510-061f589989d0-r1796149058.3: held: statement mo-358119 is flagged (content/open_review.json on main), no verdict yet
+20:23:36 #84545 run b84545-afc92bc13c5d-r1796154241.3: held: statement mo-71856 is flagged (content/open_review.json on main), no verdict yet
+20:23:36 #84705 run b84705-54bf2c4fba83-r1796150820.3: held: statement mo-324503 is flagged (content/open_review.json on main), no verdict yet
+20:23:36 #84740 run b84740-a804384031bb-r1796148923.3: held: statement mse-253518 is flagged (content/open_review.json on main), no verdict yet
+20:23:38 #84949 run b84949-65c37c417e5e-r1796149041.3: held: statement mo-358583 is flagged (content/open_review.json on main), no verdict yet
+20:23:38 #85856 run b85856-856d54626a18-r1796154822.3: held: statement mo-49878 is flagged (content/open_review.json on main), no verdict yet
+20:23:38 #86853 run b86853-fc371253fb1c-r1796148993.3: held: statement mo-236806 is flagged (content/open_review.json on main), no verdict yet
+20:23:38 #86914 run b86914-613370ae7199-r1796148883.3: held: statement mo-449289 is flagged (content/open_review.json on main), no verdict yet
+20:23:38 #90351 run b90351-2f861f11b531-r1796149395.3: held: statement mo-315051 is flagged (content/open_review.json on main), no verdict yet
+20:23:38 #90270 run b90270-73b7332abf1b-r1796149305.3: held: statement mo-210144 is flagged (content/open_review.json on main), no verdict yet
+20:23:38 #87977 run b87977-0c7ceab05f1a-r1796149153.3: held: statement mo-295285 is flagged (content/open_review.json on main), no verdict yet
+20:23:38 #90421 run b90421-0ff6543fa830-r1796148931.3: held: statement mo-333425 is flagged (content/open_review.json on main), no verdict yet
+20:23:39 #97042 run b97042-457f06d0a793-r1796148866.3: held (tools/merger_hold.txt), no verdict yet
+20:23:39 #92212 run b92212-997eb7a64b9f-r1796148945.3: held: statement mo-449289 is flagged (content/open_review.json on main), no verdict yet
+20:23:39 #95540 run b95540-508d631e8469-r1796149106.3: held: statement opg-circular-choosability-of-planar-graphs is flagged (content/open_review.json on main), no verdict yet
+20:23:40 #99968 run b99968-888b147dee2a.3: 1s  Tphases=pr=0 end=1exit 0 
+20:23:50 #99974 run b99974-abedc9d9a75a.3: 11s  Tphases=pr=0 refs=9 decide=10 lint=10 end=11exit 0 
+20:23:51 #100612 run b100612-b7cdfb99d2da.3: 10s  Tphases=pr=0 refs=9 decide=10 lint=10 end=10exit 0 REJECTED
+without a comment
+20:24:00 #100964 run b100964-e5d54907f7d7.3: 7s  Tphases=pr=0 refs=7 decide=7 lint=7 end=7exit 0 REJECTED
+without a comment
+20:24:00 #100618 run b100618-cc1db36ffdd8.3: 9s  Tphases=pr=0 refs=8 decide=8 lint=8 end=9exit 0 
+20:24:38 #101055 run b101055-33b2623086bb-r1796149185.3: held (tools/merger_hold.txt), no verdict yet
+20:24:40 #102428 run b102428-823a11524734.3: held: statement mo-403399 is flagged (content/open_review.json on main), no verdict yet
+20:24:42 #173615 run 46736918216.1: 3s  Tphases=pr=0 refs=3 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+20:24:43 #173604 run 46736756639.1: 4s  Tphases=pr=0 refs=2 decide=2 lint=2 end=3exit 0 
+20:24:47 #101802 run b101802-ad8f9a55219b.3: 8s  Tphases=pr=0 refs=8 decide=8 lint=8 end=8exit 0 REJECTED
+without a comment
+20:26:18 #91911 run 46737201617.1: 3s  Tphases=pr=0 prquery=0 refs=2 end=3exit 0 
+20:26:18 #91911 run 46737201617.1: held: statement mo-133378 is flagged, no verdict yet
+20:26:21 #79666 run b79666-d54e52042071-r1796150973.3: held: statement mo-141322 is flagged (content/open_review.json on main), no verdict yet
+20:26:22 #79735 run b79735-777357dc6acf-r1796148928.3: held: statement mo-23916 is flagged (content/open_review.json on main), no verdict yet
+20:26:28 #79747 run b79747-6d93a7179c12-r1796148928.3: held: statement mo-253095 is flagged (content/open_review.json on main), no verdict yet
+20:26:34 #79749 run b79749-8cd21e3b3b63-r1796148901.3: held: statement mo-267261 is flagged (content/open_review.json on main), no verdict yet
+20:26:35 #79970 run b79970-e25546bd0539-r1796148994.3: held: statement mo-364413 is flagged (content/open_review.json on main), no verdict yet
+20:26:36 #80024 run b80024-fbce0e21aea1-r1796148895.3: held: statement mo-130830 is flagged (content/open_review.json on main), no verdict yet
+20:26:37 #80060 run b80060-ebd18ae513e8-r1796148814.3: held: statement mse-2084716 is flagged (content/open_review.json on main), no verdict yet
+20:26:38 #80110 run b80110-26b7ebd20745-r1796148850.3: held: statement mse-3626640 is flagged (content/open_review.json on main), no verdict yet
+20:26:40 #80149 run b80149-56deb88cb4b0-r1796148897.3: held: statement mo-254698 is flagged (content/open_review.json on main), no verdict yet
+20:26:41 #80187 run b80187-9362d35b0da4-r1796149052.3: held: statement mse-4848183 is flagged (content/open_review.json on main), no verdict yet
+20:26:45 #80832 run b80832-8c3da0693b87-r1796148934.3: held: statement mo-160530 is flagged (content/open_review.json on main), no verdict yet
+20:26:45 #80218 run b80218-e43f1b58952a-r1796149038.3: held: statement mse-5011086 is flagged (content/open_review.json on main), no verdict yet
+20:26:45 #81258 run b81258-aeacbba250b2-r1796148940.3: held: statement mo-245556 is flagged (content/open_review.json on main), no verdict yet
+20:26:46 #81659 run b81659-9530c4a1d33e-r1796148853.3: held: statement mo-160467 is flagged (content/open_review.json on main), no verdict yet
+20:26:46 #81721 run b81721-bcdbcec37a29-r1796148865.3: held: statement mo-94143 is flagged (content/open_review.json on main), no verdict yet
+20:26:46 #81717 run b81717-a013b5721a62-r1796148955.3: held: statement mo-225699 is flagged (content/open_review.json on main), no verdict yet
+20:26:47 #82135 run b82135-83d71f7bd04a-r1796148901.3: held: statement mo-165108 is flagged (content/open_review.json on main), no verdict yet
+20:26:47 #82239 run b82239-4f7e5c445bb8-r1796149010.3: held: statement mo-239175 is flagged (content/open_review.json on main), no verdict yet
+20:26:47 #82243 run b82243-9c0b76f25dc4-r1796149402.3: held: statement mo-251368 is flagged (content/open_review.json on main), no verdict yet
+20:26:48 #82731 run b82731-da7de38c370a-r1796148879.3: held: statement mo-311345 is flagged (content/open_review.json on main), no verdict yet
+20:26:48 #82410 run b82410-13c0b5458767-r1796148928.3: held: statement mo-321862 is flagged (content/open_review.json on main), no verdict yet
+20:26:48 #82513 run b82513-ba4581f6ffc3-r1796148977.3: held: statement mo-112419 is flagged (content/open_review.json on main), no verdict yet
+20:26:49 #82751 run b82751-609facc3e770-r1796154755.3: held: statement mo-137659 is flagged (content/open_review.json on main), no verdict yet
+20:26:49 #82860 run b82860-4e980a64675c-r1796148955.3: held: statement mo-311345 is flagged (content/open_review.json on main), no verdict yet
+20:26:50 #82911 run b82911-a06f8c5235fa-r1796148910.3: held: statement mo-316758 is flagged (content/open_review.json on main), no verdict yet
+20:26:51 #82983 run b82983-42536826f9cd-r1796149062.3: held: statement mo-400612 is flagged (content/open_review.json on main), no verdict yet
+20:26:51 #82973 run b82973-08e7b0f91d8d-r1796148859.3: held: statement mo-408581 is flagged (content/open_review.json on main), no verdict yet
+20:26:51 #83025 run b83025-9df147c98d24-r1796149035.3: held: statement mo-321862 is flagged (content/open_review.json on main), no verdict yet
+20:26:52 #83105 run b83105-44e50785a52d-r1796149016.3: held: statement mo-337793 is flagged (content/open_review.json on main), no verdict yet
+20:26:52 #83059 run b83059-5360b41514e1.3: held: statement oeis-a386563 is flagged (content/open_review.json on main), no verdict yet
+20:26:52 #83299 run b83299-73f07a85abda-r1796148923.3: held: statement oeis-a327035 is flagged (content/open_review.json on main), no verdict yet
+20:26:54 #83484 run b83484-f3725272d8f6-r1796148897.3: held: statement mo-403372 is flagged (content/open_review.json on main), no verdict yet
+20:26:54 #83504 run b83504-1232fe2609f1-r1796148904.3: held: statement mo-393440 is flagged (content/open_review.json on main), no verdict yet
+20:26:54 #83574 run b83574-5ec5397e0171-r1796148998.3: held: statement mo-396048 is flagged (content/open_review.json on main), no verdict yet
+20:26:55 #83661 run b83661-0f5f35514dcc-r1796149266.3: held: statement mo-400612 is flagged (content/open_review.json on main), no verdict yet
+20:26:55 #83843 run b83843-d60e5a17b61a-r1796148895.3: held: statement mo-408581 is flagged (content/open_review.json on main), no verdict yet
+20:26:55 #83731 run b83731-fc08b3b8e7be-r1796148926.3: held: statement mo-403372 is flagged (content/open_review.json on main), no verdict yet
+20:27:09 #84321 run b84321-17e2775902dd-r1796154112.3: held: statement mo-4672 is flagged (content/open_review.json on main), no verdict yet
+20:27:09 #84510 run b84510-061f589989d0-r1796149058.3: held: statement mo-358119 is flagged (content/open_review.json on main), no verdict yet
+20:27:09 #84275 run b84275-a02d7bc50de9-r1796151174.3: held: statement mo-462557 is flagged (content/open_review.json on main), no verdict yet
+20:27:09 #84545 run b84545-afc92bc13c5d-r1796154241.3: held: statement mo-71856 is flagged (content/open_review.json on main), no verdict yet
+20:27:09 #84740 run b84740-a804384031bb-r1796148923.3: held: statement mse-253518 is flagged (content/open_review.json on main), no verdict yet
+20:27:10 #84705 run b84705-54bf2c4fba83-r1796150820.3: held: statement mo-324503 is flagged (content/open_review.json on main), no verdict yet
+20:27:10 #84949 run b84949-65c37c417e5e-r1796149041.3: held: statement mo-358583 is flagged (content/open_review.json on main), no verdict yet
+20:27:11 #85856 run b85856-856d54626a18-r1796154822.3: held: statement mo-49878 is flagged (content/open_review.json on main), no verdict yet
+20:27:11 #86853 run b86853-fc371253fb1c-r1796148993.3: held: statement mo-236806 is flagged (content/open_review.json on main), no verdict yet
+20:27:11 #86914 run b86914-613370ae7199-r1796148883.3: held: statement mo-449289 is flagged (content/open_review.json on main), no verdict yet
+20:27:11 #90270 run b90270-73b7332abf1b-r1796149305.3: held: statement mo-210144 is flagged (content/open_review.json on main), no verdict yet
+20:27:11 #87977 run b87977-0c7ceab05f1a-r1796149153.3: held: statement mo-295285 is flagged (content/open_review.json on main), no verdict yet
+20:27:15 #97042 run b97042-457f06d0a793-r1796148866.3: held (tools/merger_hold.txt), no verdict yet
+20:27:16 #90421 run b90421-0ff6543fa830-r1796148931.3: held: statement mo-333425 is flagged (content/open_review.json on main), no verdict yet
+20:27:16 #92212 run b92212-997eb7a64b9f-r1796148945.3: held: statement mo-449289 is flagged (content/open_review.json on main), no verdict yet
+20:27:16 #90351 run b90351-2f861f11b531-r1796149395.3: held: statement mo-315051 is flagged (content/open_review.json on main), no verdict yet
+20:27:16 #95540 run b95540-508d631e8469-r1796149106.3: held: statement opg-circular-choosability-of-planar-graphs is flagged (content/open_review.json on main), no verdict yet
+20:27:17 #101055 run b101055-33b2623086bb-r1796149185.3: held (tools/merger_hold.txt), no verdict yet
+20:27:17 #102428 run b102428-823a11524734.3: held: statement mo-403399 is flagged (content/open_review.json on main), no verdict yet
+20:27:33 #105194 run b105194-5158e8b54139.3: 15s  Tphases=pr=0 refs=13 decide=14 lint=14 end=15exit 0 
+20:28:07 #100287 run b100287-481f129cf7a5.3: 266s  Tphases=pr=0 prquery=0 refs=9 decide=10 lintprep=35 indexed=35 lint=35 orderstart=35 orderclear=35 premerge=35 merged=265 end=266exit 0 merged by git
+20:28:08 #103254 run 46735607885.1: 170s  Tphases=pr=0 prquery=1 refs=2 decide=3 lintprep=18 indexed=18 lint=18 orderstart=18 orderclear=18 premerge=18 merged=168 end=170exit 0 merged by git
+20:28:08 #99918 run b99918-37f0684b50a5.3: 269s  Tphases=pr=0 prquery=1 refs=10 decide=11 lintprep=37 indexed=37 lint=37 orderstart=37 orderclear=37 premerge=37 merged=267 end=269exit 0 merged by git
+20:28:08 #91432 run 46735604591.1: 367s  Tphases=pr=0 prquery=0 refs=3 decide=4 lintprep=25 indexed=25 lint=25 orderstart=25 orderclear=25 premerge=25 merged=365 end=367exit 0 merged by git
+20:28:08 #90373 run 46735663027.1: 373s  Tphases=pr=0 prquery=0 refs=2 decide=3 lintprep=22 indexed=22 lint=22 orderstart=22 orderclear=22 premerge=22 merged=371 end=373exit 0 merged by git
+20:28:08 #94812 run 46737174707.1: 142s  Tphases=pr=0 prquery=0 refs=2 decide=2 lintprep=16 indexed=16 lint=16 orderstart=16 orderclear=16 premerge=16 merged=140 end=142exit 0 merged by git
+20:28:09 #100266 run b100266-8c58f57cf82c.3: 267s  Tphases=pr=0 prquery=0 refs=9 decide=10 lintprep=35 indexed=35 lint=35 orderstart=35 orderclear=35 premerge=35 merged=265 end=267exit 0 merged by git
+20:28:09 #89531 run 46736082759.1: 384s group commit: 27 merges fetch=19.306012011s build=2.576138726s push=23.435791173s builder=group slot=6 requests=29 Tphases=pr=0 prquery=1 refs=3 decide=3 lintprep=19 indexed=19 lint=19 orderstart=19 orderclear=19 premerge=19 merged=381 end=384exit 0 merged by git
+20:28:09 #90722 run 46736230926.1: 374s  Tphases=pr=0 prquery=0 refs=2 decide=3 lintprep=22 indexed=22 lint=22 orderstart=22 orderclear=22 premerge=22 merged=373 end=374exit 0 merged by git
+20:28:10 #104118 run b104118-5284c9fb24ce.3: 143s  Tphases=pr=1 prquery=1 refs=7 decide=7 lintprep=22 indexed=22 lint=22 orderstart=22 orderclear=22 premerge=22 merged=142 end=143exit 0 merged by git
+20:28:10 #101692 run 46735352817.1: 351s  Tphases=pr=0 prquery=1 refs=3 decide=3 lintprep=23 indexed=24 lint=24 orderstart=24 orderclear=24 premerge=24 merged=349 end=351exit 0 merged by git
+20:28:11 #104136 run b104136-0c4ec8103d07.3: 117s  Tphases=pr=0 prquery=1 refs=7 decide=8 lintprep=25 indexed=25 lint=25 orderstart=25 orderclear=25 premerge=25 merged=115 end=117exit 0 merged by git
+20:28:11 #102536 run b102536-4ecd88ecf416.3: 205s  Tphases=pr=0 prquery=0 refs=9 decide=9 lintprep=27 indexed=27 lint=27 orderstart=27 orderclear=27 premerge=27 merged=202 end=205exit 0 merged by git
+20:28:11 #103151 run b103151-c07ec95eb7e4.3: 203s  Tphases=pr=0 prquery=1 refs=6 decide=6 lintprep=25 indexed=25 lint=25 orderstart=25 orderclear=25 premerge=25 merged=201 end=203exit 0 merged by git
+20:28:11 #102619 run b102619-ca0fb42fb197.3: 205s  Tphases=pr=0 prquery=0 refs=11 decide=11 lintprep=28 indexed=28 lint=28 orderstart=28 orderclear=28 premerge=28 merged=203 end=205exit 0 merged by git
+20:28:11 #100080 run b100080-372ac58b99e2.3: 272s  Tphases=pr=0 prquery=1 refs=8 decide=8 lintprep=33 indexed=33 lint=34 orderstart=34 orderclear=34 premerge=34 merged=269 end=272exit 0 merged by git
+20:28:12 #102376 run 46735350937.1: 350s  Tphases=pr=0 prquery=1 refs=3 decide=3 lintprep=23 indexed=23 lint=23 orderstart=23 orderclear=23 premerge=23 merged=349 end=350exit 0 merged by git
+20:28:12 #94572 run 46735089781.1: 371s  Tphases=pr=0 prquery=0 refs=3 decide=4 lintprep=23 indexed=23 lint=23 orderstart=23 orderclear=24 premerge=24 merged=369 end=371exit 0 merged by git
+20:28:12 #103062 run b103062-202fe0deca7e.3: 205s  Tphases=pr=0 prquery=0 refs=7 decide=8 lintprep=26 indexed=26 lint=26 orderstart=26 orderclear=26 premerge=26 merged=202 end=205exit 0 merged by git
+20:28:12 #90791 run 46737030713.1: 212s  Tphases=pr=0 prquery=1 refs=3 decide=4 lintprep=20 indexed=20 lint=20 orderstart=20 orderclear=20 premerge=20 merged=210 end=212exit 0 merged by git
+20:28:12 #90839 run 46735369178.1: 371s  Tphases=pr=0 prquery=0 refs=4 decide=4 lintprep=27 indexed=27 lint=27 orderstart=27 orderclear=28 premerge=28 merged=368 end=371exit 0 merged by git
+20:28:12 #103158 run 46735127405.1: 326s  Tphases=pr=0 prquery=0 refs=1 decide=2 lintprep=17 indexed=17 lint=17 orderstart=17 orderclear=17 premerge=17 merged=323 end=325exit 0 merged by git
+20:28:12 #90990 run 46737264451.1: 117s  Tphases=pr=0 prquery=0 refs=2 decide=2 lintprep=19 indexed=19 lint=19 orderstart=19 orderclear=19 premerge=19 merged=115 end=117exit 0 merged by git
+20:28:13 #105690 run b105690-32e1e6b0989e.3: 2s  Tphases=pr=0 end=2exit 0 
+20:28:13 #103635 run 46735778542.1: 174s  Tphases=pr=0 prquery=1 refs=2 decide=2 lintprep=18 indexed=18 lint=18 orderstart=18 orderclear=18 premerge=18 merged=173 end=174exit 0 merged by git
+20:28:13 #81473 run b81473-43a868d4f9d4.3: 89s  Tphases=pr=0 prquery=0 refs=8 decide=8 lintprep=20 indexed=20 lint=20 orderstart=20 orderclear=20 premerge=20 merged=85 end=87exit 0 merged by git
+20:28:13 #100158 run b100158-46b8fd6a6084.3: 272s  Tphases=pr=0 prquery=0 refs=8 decide=9 lintprep=34 indexed=34 lint=34 orderstart=34 orderclear=34 premerge=34 merged=270 end=271exit 0 merged by git
+20:28:13 #99985 run b99985-2d823c8a657c.3: 274s  Tphases=pr=0 prquery=1 refs=14 decide=15 lintprep=41 indexed=41 lint=41 orderstart=41 orderclear=41 premerge=41 merged=271 end=274exit 0 merged by git
+20:28:15 #103754 run b103754-f8b2d904bb9f.3: 178s  Tphases=pr=0 prquery=1 refs=10 decide=10 lintprep=25 indexed=25 lint=25 orderstart=25 orderclear=25 premerge=25 end=178exit 0 already on main
+20:28:15 #106264 run b106264-f17d64328677-r1796155654.3: held: statement mo-230490 is flagged (content/open_review.json on main), no verdict yet
+20:28:15 #105901 run b105901-108b95bbdcf9.3: 1s  Tphases=pr=0 end=1exit 1 
+    gh: Not Found (HTTP 404)
+    pull request #105901 answered 404: first sighting, confirmed again in 600s at the earliest
+    Tphases=pr=0 end=1
+20:28:15 #105901 run b105901-108b95bbdcf9.3: worker failed before a decision, retained for retry
+20:28:15 #101520 run b101520-1ec681cfba5b.3: 364s  Tphases=pr=0 prquery=0 refs=8 decide=8 lintprep=28 indexed=28 lint=28 orderstart=28 orderclear=28 premerge=28 end=364exit 0 already on main
+20:28:25 #105350 run b105350-f3889af8fad1.3: 14s  Tphases=pr=1 refs=12 decide=13 lint=13 end=14exit 0 
+20:28:25 #106377 run b106377-d1b2a0d53cba.3: 9s  Tphases=pr=0 refs=9 decide=9 lint=9 end=9exit 0 REJECTED
+without a comment
+20:28:33 #105856 run b105856-265180407f94.3: 18s  Tphases=pr=0 refs=18 decide=18 lint=18 end=18exit 0 REJECTED
+without a comment
+20:28:33 #105912 run b105912-afff05096635.3: 19s  Tphases=pr=0 refs=17 decide=19 lint=19 end=19exit 0 REJECTED
+without a comment
+20:28:33 #105721 run b105721-92ee24facfd4.3: 22s  Tphases=pr=0 refs=18 decide=19 lint=19 end=21exit 0 
+20:28:36 #106468 run b106468-e60f60d979bc.3: 20s  Tphases=pr=0 refs=19 decide=20 lint=20 end=20exit 0 REJECTED
+without a comment
+20:28:55 #109292 run b109292-ec708d9190dd.3: held: statement mo-510456 is flagged (content/open_review.json on main), no verdict yet
+20:28:56 #173608 run 46737658172.1: 1s  Tphases=pr=0 end=1exit 0 skip: stale
+20:28:57 #108515 run b108515-ead8e3370367.3: 2s  Tphases=pr=0 prfallback=0 end=1exit 0 
+20:29:02 #107654 run b107654-6e0acdf25836.3: 8s  Tphases=pr=0 refs=7 decide=8 lint=8 end=8exit 0 
+20:29:04 #107531 run b107531-1e009ca97a1d.3: 10s  Tphases=pr=0 refs=10 decide=10 lint=10 end=10exit 0 REJECTED
+without a comment
+20:29:23 #110773 run b110773-0a9a31503567.3: 7s  Tphases=pr=0 prquery=1 refs=6 end=7exit 0 
+20:29:23 #110773 run b110773-0a9a31503567.3: held: statement mse-1542692 is flagged, no verdict yet
+20:29:23 #109911 run b109911-b42fc08e8de2.3: 7s  Tphases=pr=0 refs=6 decide=6 lint=6 end=7exit 0 
+20:29:26 #111066 run b111066-fe3a0977a514.3: 10s  Tphases=pr=0 refs=9 decide=10 lint=10 end=10exit 0 REJECTED
+without a comment
+20:29:26 #109743 run b109743-6001dd2c48c9.3: 10s  Tphases=pr=0 refs=8 decide=9 lint=9 end=10exit 0 
+20:29:54 #111289 run b111289-75760ce19460-r1796150058.3: held (tools/merger_hold.txt), no verdict yet
+20:30:04 #112050 run b112050-1ef7c44e0916.3: 8s  Tphases=pr=0 refs=7 decide=7 lint=7 end=8exit 0 
+20:30:04 #111573 run b111573-be89eadf8179.3: 10s  Tphases=pr=0 refs=7 decide=8 lint=8 end=9exit 0 
+20:30:09 #111486 run b111486-3dc5c0f43c09.3: 15s  Tphases=pr=0 refs=14 decide=14 lint=14 end=15exit 0 
+20:31:01 #105901 run b105901-108b95bbdcf9.3: answered 404 166s ago, read again after 600s, no verdict yet
+20:31:01 #112345 run b112345-b5ba252dfda3-r1796150046.3: held (tools/merger_hold.txt), no verdict yet
+20:31:03 #112418 run b112418-b18358662d2c.3: 1s  Tphases=pr=0 end=1exit 0 
+20:31:10 #112403 run b112403-b827224631b8.3: 8s  Tphases=pr=0 refs=7 decide=7 lint=7 end=8exit 0 
+20:31:12 #112828 run b112828-367847a1b4a1-r1796154011.3: held: statement oeis-a398220 is flagged (content/open_review.json on main), no verdict yet
